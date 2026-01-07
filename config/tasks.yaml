@@ -1,0 +1,30 @@
+train_ai_task:
+  description: "Train AI fraud detection model using labeled data."
+  expected_output: "A trained AI model saved for later use."
+  agent: ai_agent
+
+detect_ai_fraud_task:
+  description: "Detect fraud using AI for uploaded transactions."
+  expected_output: "A transaction table with fraud probabilities."
+  agent: ai_agent
+
+detect_rules_fraud_task:
+  description: "Detect fraud using rule-based logic."
+  expected_output: "A transaction table with flagged frauds."
+  agent: rules_agent
+
+refine_labeled_data_task:
+  description: >
+    Analyze AI's mistakes, generate synthetic labeled fraud transactions, 
+    and improve the AI training dataset.
+  expected_output: >
+    A refined labeled dataset with enhanced fraud patterns.
+  agent: inspector
+
+  enhance_labeled_dataset_task:
+  description: >
+    Review discrepancies from fraud detection, compare with the original labeled dataset, 
+    and create an improved fraud-labeled dataset with correct annotations.
+  expected_output: >
+    An improved fraud-labeled dataset containing the enhanced fraud labels and comments.
+  agent: inspector_agent

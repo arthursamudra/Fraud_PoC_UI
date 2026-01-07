@@ -1,0 +1,12 @@
+TransactionID,UserID,Amount,TransactionTime,Location,Merchant,DeviceID,Status
+1031,3001,1.0,2025-01-10 10:00:00,Berlin Germany,Spotify,DEV12345,Completed
+1032,3001,1.0,2025-01-10 10:02:00,Berlin Germany,Netflix,DEV12345,Completed
+1033,3001,1.0,2025-01-10 10:04:00,Berlin Germany,iTunes,DEV12345,Completed
+1034,3002,2500.0,2025-01-10 11:00:00,Tokyo Japan,Amazon,DEV54321,Completed
+1035,3002,10.0,2025-01-10 11:05:00,Tokyo Japan,Starbucks,DEV54321,Completed
+1036,3003,500.0,2025-01-10 11:30:00,Lagos Nigeria,Jumia,DEV67890,Failed
+1037,3003,1500.0,2025-01-10 11:32:00,Lagos Nigeria,Jumia,DEV67890,Failed
+1038,3003,4000.0,2025-01-10 11:35:00,Lagos Nigeria,Jumia,DEV67890,Completed
+1039,3004,300.0,2025-01-10 12:00:00,Mumbai India,Zara,DEV13579,Completed
+1040,3004,15000.0,2025-01-10 12:15:00,London UK,Louis Vuitton,DEV24680,Completed
+1041,3005,0.0,2025-01-10 12:30:00,Dubai UAE,Fake Merchant,DEV97531,Failed
